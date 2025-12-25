@@ -1,0 +1,13 @@
+plan_task:
+  description: >
+    Create a 6-step plan for: {topic}. Use numbered steps.
+  expected_output: >
+    A numbered 6-step plan.
+  agent: planner
+
+write_task:
+  description: >
+    Write a 200-word explanation about: {topic}. Keep it simple.
+  expected_output: >
+    A 200-word explanation.
+  agent: writer
